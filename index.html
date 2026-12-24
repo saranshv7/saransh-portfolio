@@ -324,6 +324,14 @@ h2.sec-title .serif.green{color:var(--green)}
 .fit .btn.primary:hover{background:var(--amber-f);border-color:var(--amber-f)}
 .fit .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
 .fit .btn.ghost:hover{border-color:#fff;box-shadow:none}
+.all-links{margin-top:34px;position:relative;z-index:1}
+.all-links h3{font-family:"IBM Plex Mono",monospace;font-size:.72rem;font-weight:600;text-transform:uppercase;letter-spacing:.16em;color:#c9d8ff;margin:0 0 14px}
+.all-links-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.all-links a{display:block;padding:16px 18px;border:1.5px solid rgba(255,255,255,.45);border-radius:16px;color:#fff;text-decoration:none;background:rgba(255,255,255,.08);transition:background .2s ease,transform .2s ease}
+.all-links a:hover{background:rgba(255,255,255,.18);transform:translateY(-2px)}
+.all-links b{display:block;font-size:1.02rem;margin-bottom:4px}
+.all-links span{font-size:.88rem;font-weight:500;color:#dbe6ff;line-height:1.45;display:block}
+
 
 /* ---------- footer ---------- */
 footer{border-top:1px solid var(--line);padding:52px 0 64px;background:var(--surface)}
@@ -980,6 +988,16 @@ body[data-theme="dark"] .giant .outline{-webkit-text-stroke-color:#f5f6fa}
         <button class="btn ghost" type="button" id="copyEmail" style="font:inherit;font-weight:800;cursor:pointer">Copy email</button>
         <a class="btn ghost" href="https://www.linkedin.com/in/saranshv7/" target="_blank" rel="noopener">Connect on LinkedIn <span class="arr" aria-hidden="true">↗</span></a>
       </div>
+      <div class="all-links">
+        <h3>All portfolio links</h3>
+        <div class="all-links-grid">
+          <a href="https://saranshv7.github.io/saransh-portfolio/"><b>Portfolio ↗</b><span>saranshv7.github.io/saransh-portfolio — design leadership home</span></a>
+          <a href="#work"><b>Selected Work ↗</b><span>AI, insurance &amp; fintech case studies</span></a>
+          <a href="#lab"><b>Experiments ↗</b><span>Design tokens playground &amp; AI experiments</span></a>
+          <a href="https://www.behance.net/saranshv7" target="_blank" rel="noopener"><b>Behance ↗</b><span>behance.net/saranshv7 — visual design archive</span></a>
+          <a href="https://www.linkedin.com/in/saranshv7/" target="_blank" rel="noopener"><b>LinkedIn ↗</b><span>linkedin.com/in/saranshv7 — connect &amp; follow</span></a>
+        </div>
+      </div>
       <p id="copyMsg" role="status" aria-live="polite" style="margin:16px 0 0;font-weight:700;color:#ffd97a;min-height:1.5em;position:relative;z-index:1"></p>
     </div>
   </div>
@@ -1003,6 +1021,8 @@ body[data-theme="dark"] .giant .outline{-webkit-text-stroke-color:#f5f6fa}
         <a href="mailto:Saranshv7@gmail.com">Saranshv7@gmail.com <span aria-hidden="true">↗</span></a>
         <a href="https://www.linkedin.com/in/saranshv7/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
         <a href="https://behance.net/saranshv7" target="_blank" rel="noopener">Behance <span class="note">— visual archive of earlier work</span> <span aria-hidden="true">↗</span></a>
+        <a href="#work">Selected Work <span class="note">— case studies</span> <span aria-hidden="true">↗</span></a>
+        <a href="#lab">Experiments <span class="note">— tokens playground</span> <span aria-hidden="true">↗</span></a>
       </div>
     </div>
     <div class="foot-base">
