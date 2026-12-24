@@ -333,6 +333,15 @@ h2.sec-title .serif.green{color:var(--green)}
 .all-links span{font-size:.88rem;font-weight:500;color:#dbe6ff;line-height:1.45;display:block}
 
 
+/* ---------- project links ---------- */
+.project-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:36px}
+.project-card{display:block;background:var(--surface);border:1.5px solid var(--line);border-top:6px solid var(--acc,var(--blue));border-radius:20px;padding:22px;color:var(--ink);text-decoration:none;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.project-card:hover{transform:translateY(-3px);border-color:var(--acc,var(--blue));box-shadow:0 18px 36px -24px rgba(0,0,0,.45)}
+.project-card .p-cat{font-family:"IBM Plex Mono",monospace;font-size:.68rem;font-weight:600;text-transform:uppercase;letter-spacing:.15em;color:var(--muted)}
+.project-card b{display:block;font-size:1.18rem;line-height:1.25;margin:9px 0 7px}
+.project-card span{display:block;color:var(--muted);font-weight:500;line-height:1.5}
+.project-card .p-url{display:block;margin-top:16px;color:var(--blue);font-weight:800;word-break:break-word}
+
 /* ---------- footer ---------- */
 footer{border-top:1px solid var(--line);padding:52px 0 64px;background:var(--surface)}
 .foot{display:flex;justify-content:space-between;gap:34px;flex-wrap:wrap;align-items:flex-start}
@@ -474,6 +483,7 @@ body[data-theme="dark"] .giant .outline{-webkit-text-stroke-color:#f5f6fa}
     </a>
     <div class="nav-links">
       <a href="#work">Work</a>
+      <a href="#project-links">Project Links</a>
       <a href="#leadership" class="hide-s">Leadership</a>
       <a href="#experience" class="hide-s">Experience</a>
       <a href="#lab" class="hide-s">AI Lab</a>
@@ -790,6 +800,22 @@ body[data-theme="dark"] .giant .outline{-webkit-text-stroke-color:#f5f6fa}
   </div>
 </section>
 
+<section id="project-links">
+  <div class="wrap">
+    <p class="sec-label reveal"><span class="dots" aria-hidden="true"><i class="b"></i><i class="g"></i><i class="a"></i><i class="r"></i></span>01B · Project Links</p>
+    <h2 class="sec-title reveal">Project links<br><span class="serif green">from my CV.</span></h2>
+    <p class="sec-sub reveal">Live products, apps and pages linked in my CV — tap any card to open it.</p>
+    <div class="project-grid">
+      <a class="project-card reveal" style="--acc:var(--green)" href="https://www.smartbp.app/" target="_blank" rel="noopener"><span class="p-cat">Healthcare App</span><b>Smart BP App ↗</b><span>Blood-pressure tracking application.</span><span class="p-url">smartbp.app</span></a>
+      <a class="project-card reveal" style="--acc:var(--red)" href="https://www.cardiobyte.app/" target="_blank" rel="noopener"><span class="p-cat">AI Healthcare</span><b>AI Cardiobyte App ↗</b><span>AI heart-health application.</span><span class="p-url">cardiobyte.app</span></a>
+      <a class="project-card reveal" style="--acc:var(--blue)" href="https://assurekit.com/" target="_blank" rel="noopener"><span class="p-cat">Insurance Website</span><b>Assurekit Website ↗</b><span>Insurance platform website.</span><span class="p-url">assurekit.com</span></a>
+      <a class="project-card reveal" style="--acc:var(--amber-f)" href="https://gym-management-saas-frontend-lcle.vercel.app/sign-in" target="_blank" rel="noopener"><span class="p-cat">SaaS Product</span><b>LiftUp Gym Management System ↗</b><span>Gym management system — live app sign-in.</span><span class="p-url">Open live app</span></a>
+      <a class="project-card reveal" style="--acc:var(--violet)" href="https://www.zeuslearning.com/quantum" target="_blank" rel="noopener"><span class="p-cat">Learning Product</span><b>Quantum Webpage ↗</b><span>Quantum learning product page.</span><span class="p-url">zeuslearning.com/quantum</span></a>
+      <a class="project-card reveal" style="--acc:var(--green)" href="https://apps.apple.com/us/app/terrisage-real-estate-crm/id6775200375" target="_blank" rel="noopener"><span class="p-cat">Real Estate CRM</span><b>Real Estate CRM App ↗</b><span>Terrisage Real Estate CRM application.</span><span class="p-url">View on the App Store</span></a>
+    </div>
+  </div>
+</section>
+
 <section id="leadership">
   <div class="wrap">
     <p class="sec-label reveal"><span class="dots" aria-hidden="true"><i class="r"></i><i class="a"></i><i class="g"></i><i class="b"></i></span>02 · Leadership</p>
@@ -998,15 +1024,6 @@ body[data-theme="dark"] .giant .outline{-webkit-text-stroke-color:#f5f6fa}
           <a href="https://www.linkedin.com/in/saranshv7/" target="_blank" rel="noopener"><b>LinkedIn ↗</b><span>linkedin.com/in/saranshv7 — connect &amp; follow</span></a>
         </div>
       </div>
-        <h3 style="margin-top:30px">Project links from my CV</h3>
-        <div class="all-links-grid">
-          <a href="https://www.smartbp.app/" target="_blank" rel="noopener"><b>Smart BP App ↗</b><span>smartbp.app — blood-pressure tracking app</span></a>
-          <a href="https://www.cardiobyte.app/" target="_blank" rel="noopener"><b>AI Cardiobyte App ↗</b><span>cardiobyte.app — AI heart-health application</span></a>
-          <a href="https://assurekit.com/" target="_blank" rel="noopener"><b>Assurekit Website ↗</b><span>assurekit.com — insurance platform website</span></a>
-          <a href="https://gym-management-saas-frontend-lcle.vercel.app/sign-in" target="_blank" rel="noopener"><b>LiftUp Gym Management ↗</b><span>Gym management system — live app sign-in</span></a>
-          <a href="https://www.zeuslearning.com/quantum" target="_blank" rel="noopener"><b>Quantum Webpage ↗</b><span>zeuslearning.com/quantum — learning product page</span></a>
-          <a href="https://apps.apple.com/us/app/terrisage-real-estate-crm/id6775200375" target="_blank" rel="noopener"><b>Real Estate CRM App ↗</b><span>Terrisage Real Estate CRM — App Store</span></a>
-        </div>
       <p id="copyMsg" role="status" aria-live="polite" style="margin:16px 0 0;font-weight:700;color:#ffd97a;min-height:1.5em;position:relative;z-index:1"></p>
     </div>
   </div>
