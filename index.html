@@ -341,6 +341,12 @@ h2.sec-title .serif.green{color:var(--green)}
 .project-card b{display:block;font-size:1.18rem;line-height:1.25;margin:9px 0 7px}
 .project-card span{display:block;color:var(--muted);font-weight:500;line-height:1.5}
 .project-card .p-url{display:block;margin-top:16px;color:var(--blue);font-weight:800;word-break:break-word}
+.live-projects{margin-top:72px;padding-top:52px;border-top:2px solid var(--line)}
+.live-projects h3{font-size:clamp(1.9rem,4vw,3rem);line-height:1.05;letter-spacing:-.03em;margin:10px 0 12px}
+.live-projects .live-sub{color:var(--muted);font-size:1.05rem;line-height:1.65;max-width:760px;margin:0}
+.live-projects .project-grid{margin-top:30px}
+.project-card .p-focus{display:block;margin-top:14px;padding-top:14px;border-top:1px solid var(--line);font-size:.92rem}
+.project-card .p-focus strong{color:var(--ink)}
 
 /* ---------- footer ---------- */
 footer{border-top:1px solid var(--line);padding:52px 0 64px;background:var(--surface)}
@@ -559,7 +565,7 @@ body[data-theme="dark"] .giant .outline{-webkit-text-stroke-color:#f5f6fa}
   <div class="wrap">
     <p class="sec-label reveal"><span class="dots" aria-hidden="true"><i class="b"></i><i class="r"></i><i class="a"></i><i class="g"></i></span>01 · Selected work</p>
     <h2 class="sec-title reveal">Outcome first.<br>Then the <span class="serif">story</span> behind it.</h2>
-    <p class="sec-sub reveal">Six programmes where I owned the design direction and the team. Each one opens with what it achieved, then walks the arc — context, challenge, exploration, solution, impact. Client work is described without confidential detail. <span class="annot">start with the blue one <svg width="26" height="18" viewBox="0 0 26 18" fill="none" aria-hidden="true"><path d="M2 3c7 8 14 10 21 9M18 5l5 7-8 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></p>
+    <p class="sec-sub reveal">Six programmes where I owned the design direction and the team. Each one opens with what it achieved, then walks the arc — context, challenge, exploration, solution, impact. Client work is described without confidential detail. Live project links and product information follow the case studies. <span class="annot">start with the blue one <svg width="26" height="18" viewBox="0 0 26 18" fill="none" aria-hidden="true"><path d="M2 3c7 8 14 10 21 9M18 5l5 7-8 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></p>
 
     <div class="filters" role="group" aria-label="Filter case studies">
       <button type="button" data-filter="all" aria-pressed="true">All work</button>
@@ -796,6 +802,55 @@ body[data-theme="dark"] .giant .outline{-webkit-text-stroke-color:#f5f6fa}
         </div>
       </article>
 
+    </div>
+    <div class="live-projects" id="live-projects">
+      <p class="sec-label reveal"><span class="dots" aria-hidden="true"><i class="g"></i><i class="b"></i><i class="r"></i><i class="a"></i></span>Live Projects</p>
+      <h3 class="reveal">Live project links &amp; <span class="serif green">product information</span></h3>
+      <p class="live-sub reveal">Public products and platforms connected to my work across AI healthcare, insurance, enterprise AI, real-estate CRM and enterprise learning. Tap any card to visit the live product.</p>
+      <div class="project-grid">
+        <a class="project-card reveal" style="--acc:var(--red)" href="https://www.cardiobyte.app/" target="_blank" rel="noopener">
+          <span class="p-cat">AI Healthcare · Live App</span><b>Cardiobyte Health App ↗</b>
+          <span>Heart-health insights using Apple Health and camera-based heart-rate measurement, connecting activity, sleep, stress, HRV and mindfulness into visual explanations.</span>
+          <span class="p-focus"><strong>Design focus:</strong> health-data visualisation, understandable AI insights and clear medical-disclaimer trust cues.</span>
+          <span class="p-url">Visit cardiobyte.app</span>
+        </a>
+        <a class="project-card reveal" style="--acc:var(--green)" href="https://www.smartbp.app/" target="_blank" rel="noopener">
+          <span class="p-cat">Healthcare · Blood Pressure</span><b>SmartBP App ↗</b>
+          <span>Blood-pressure tracking with manual entry, Apple Health, Google Health Connect and Bluetooth-monitor sync, plus charts, trends, correlation analysis and doctor-ready PDF/CSV reports.</span>
+          <span class="p-focus"><strong>Design focus:</strong> accessible recording, readable trends and sharing progress with clinicians.</span>
+          <span class="p-url">Visit smartbp.app</span>
+        </a>
+        <a class="project-card reveal" style="--acc:var(--blue)" href="https://www.terrisage.com/" target="_blank" rel="noopener">
+          <span class="p-cat">Real Estate · CRM Platform</span><b>Terrisage Website ↗</b>
+          <span>Mobile-first operating system for real-estate teams, bringing enquiries, leads, properties, projects, tasks and site visits into one pipeline.</span>
+          <span class="p-focus"><strong>Product highlights:</strong> AI WhatsApp assistant, Smart Paste, AI property descriptions, voice notes and team-performance visibility.</span>
+          <span class="p-url">Visit terrisage.com</span>
+        </a>
+        <a class="project-card reveal" style="--acc:var(--green)" href="https://apps.apple.com/us/app/terrisage-real-estate-crm/id6775200375" target="_blank" rel="noopener">
+          <span class="p-cat">Real Estate · iOS App</span><b>Terrisage Real Estate CRM App ↗</b>
+          <span>The mobile CRM experience for managing active leads, enquiries, appointments, properties and conversion while agents are working in the field.</span>
+          <span class="p-focus"><strong>Design focus:</strong> pipeline-in-your-pocket workflows, quick follow-ups and clear next actions.</span>
+          <span class="p-url">View on the App Store</span>
+        </a>
+        <a class="project-card reveal" style="--acc:var(--violet)" href="https://www.jagotech.ai/" target="_blank" rel="noopener">
+          <span class="p-cat">Enterprise AI · Agentic Platform</span><b>Jago AI ↗</b>
+          <span>Enterprise AI agents that work across existing business tools to ask questions, predict risks, automate workflows and analyse why numbers moved.</span>
+          <span class="p-focus"><strong>My work context:</strong> design direction for conversational AI experiences, multilingual interactions and human-approved automation.</span>
+          <span class="p-url">Visit jagotech.ai</span>
+        </a>
+        <a class="project-card reveal" style="--acc:var(--blue)" href="https://www.assurekit.com/" target="_blank" rel="noopener">
+          <span class="p-cat">Insurance · Embedded Protection</span><b>Assurekit ↗</b>
+          <span>Full-stack embedded protection platform for digital businesses, covering merchant, purchase and aftercare protection with claims and benefits managed end to end.</span>
+          <span class="p-focus"><strong>Design focus:</strong> making protection, claims and servicing feel clear, trustworthy and easy to embed in customer journeys.</span>
+          <span class="p-url">Visit assurekit.com</span>
+        </a>
+        <a class="project-card reveal" style="--acc:var(--amber-f)" href="https://www.skillsoft.com/meet-skillsoft-percipio" target="_blank" rel="noopener">
+          <span class="p-cat">Enterprise Learning · AI Platform</span><b>Skillsoft Percipio ↗</b>
+          <span>AI-native skills-management platform that helps organisations identify skills gaps, build capability, personalise learning and prove impact through analytics.</span>
+          <span class="p-focus"><strong>My work context:</strong> Percipio Analytics admin experience, detailed reporting, executive dashboards, AI assistant flows and design-system governance.</span>
+          <span class="p-url">Visit Skillsoft Percipio</span>
+        </a>
+      </div>
     </div>
   </div>
 </section>
