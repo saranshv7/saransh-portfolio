@@ -85,6 +85,17 @@ nav{position:sticky;top:14px;z-index:60;padding:0 18px}
 @media(max-width:620px){nav{top:10px;padding:0 12px}.brand>span:last-child{display:none}.brand{flex:none}.nav-in{gap:8px;padding:6px;background:#fff}.monogram{width:36px;height:36px}.nav-links{gap:10px;flex:1;justify-content:flex-end}.nav-links a[href="#work"]{margin-right:auto}.nav-links a[href="#live-projects"]{display:none}.nav-links a{display:inline-flex;align-items:center;min-height:44px;padding:0 8px;font-size:.85rem}.theme-btn{width:44px;height:44px;min-height:44px;padding:0;overflow:hidden;font-size:0;color:transparent;flex:none;display:inline-flex;align-items:center;justify-content:center}.theme-btn::before{content:'☀';font-size:18px;line-height:1;color:var(--ink)}html{scroll-padding-top:104px}section[id],#live-projects{scroll-margin-top:104px}}
 html{scroll-padding-top:150px}
 section[id],#live-projects{scroll-margin-top:150px}
+.hamburger,.mobile-menu{display:none}
+@media(max-width:620px){
+ .nav-links a[href="#work"]{display:none}
+ .hamburger{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;min-height:44px;border-radius:999px;border:1.5px solid var(--line-2);background:var(--surface);color:var(--ink);font-size:20px;cursor:pointer;flex:none}
+ .mobile-menu{position:absolute;top:calc(100% + 8px);left:12px;right:12px;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);padding:10px;z-index:70}
+ .mobile-menu.open{display:block}
+ .mobile-menu a{display:flex;align-items:center;min-height:48px;padding:0 14px;border-radius:12px;color:var(--ink);text-decoration:none;font-weight:700;font-size:1rem}
+ .mobile-menu a:active,.mobile-menu a:hover{background:var(--surface-2)}
+ nav{position:sticky}
+ body[data-theme="dark"] .mobile-menu{background:#1a1d27}
+}
 
 /* ---------- hero ---------- */
 .hero{position:relative;padding:76px 0 0;overflow:hidden}
@@ -498,7 +509,17 @@ body[data-theme="dark"] .giant .outline{-webkit-text-stroke-color:#f5f6fa}
       <a href="#about" class="hide-s">About</a>
       <button type="button" class="theme-btn" id="themeBtn" aria-label="Switch colour theme. Current theme: light">☀ Light</button>
       <a href="#contact" class="nav-cta">Let’s talk ↗</a>
+      <button type="button" class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">☰</button>
     </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu" role="menu">
+    <a href="#work">Work</a>
+    <a href="#live-projects">Live Projects</a>
+    <a href="#leadership">Leadership</a>
+    <a href="#experience">Experience</a>
+    <a href="#lab">AI Lab</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
   </div>
 </nav>
 
@@ -1361,6 +1382,9 @@ body[data-theme="dark"] .giant .outline{-webkit-text-stroke-color:#f5f6fa}
     if((e.key==='s'||e.key==='S')&&t&&!/INPUT|TEXTAREA/.test(t.tagName)){confetti(window.innerWidth/2,window.innerHeight/3);}
   });
 })();
+</script>
+<script>
+(function(){var b=document.getElementById('hamburgerBtn'),m=document.getElementById('mobileMenu');if(!b||!m)return;b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu');b.textContent=o?'✕':'☰';});m.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){m.classList.remove('open');b.setAttribute('aria-expanded','false');b.textContent='☰';});});})();
 </script>
 </body>
 </html>
